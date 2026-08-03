@@ -1,0 +1,10 @@
+{
+  "name": "opencode-proxy-vercel",
+  "version": "1.0.0",
+  "private": true,
+  "description": "OpenAI-compatible proxy for OpenCode Zen / Go, deployable on Vercel Edge",
+  "devDependencies": {
+    "typescript": "^5.6.0",
+    "@types/node": "^22.0.0"
+  }
+}
